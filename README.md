@@ -2,7 +2,11 @@
 
 **Version-pinned workshop:** `pydantic==2.13.4` · **Practical project:** ProcureLedger · Versioned Procurement Event Replay
 
-[Open notebook](pydantic-data-contracts-from-zero-to-advanced.ipynb) · [Kaggle notebook](https://www.kaggle.com/code/syedasimalishah/pydantic-data-contracts-from-zero-to-advanced) · [Interactive API tree](https://asimali004.github.io/ai-engineering-api-notebooks/pydantic.html) · [Offline HTML](api-tree.html) · [13-library hub](https://github.com/asimali004/ai-engineering-api-notebooks)
+[Open notebook](pydantic-data-contracts-from-zero-to-advanced.ipynb) · [Kaggle notebook](https://www.kaggle.com/code/syedasimalishah/pydantic-data-contracts-from-zero-to-advanced) · [Offline HTML](api-tree.html) · [13-library hub](https://github.com/asimali004/ai-engineering-api-notebooks)
+
+[![Pydantic API tree — click to explore](api-tree-preview.svg)](https://asimali004.github.io/ai-engineering-api-notebooks/pydantic.html)
+
+**[Launch the interactive API map](https://asimali004.github.io/ai-engineering-api-notebooks/pydantic.html)** — expand branches, search sections and inspect the learning tree.
 
 ## What is inside?
 
